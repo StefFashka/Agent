@@ -1,0 +1,8 @@
+algo: backtracking
+total: 1000
+wins: 927
+losses: 73
+runtime_mean: 0.0803963677999418
+runtime_mode: 0.07963130000280216
+runtime_median: 0.07941595000374946
+runtime_std: 0.004841514741334697

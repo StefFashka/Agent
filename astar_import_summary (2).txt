@@ -1,0 +1,8 @@
+algo: astar
+total: 1000
+wins: 861
+losses: 139
+runtime_mean: 0.08183005559982848
+runtime_mode: 0.08288309999625199
+runtime_median: 0.08138604999840027
+runtime_std: 0.0045217081571796835
